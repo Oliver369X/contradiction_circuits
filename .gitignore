@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Resultados de experimentos (NO subir a GitHub)
+results/
+results/*
+!results/.gitkeep
+*.png
+*.jpg
+*.pdf
+*.json
+# Excepto los datasets curados
+#!contradiction_circuits/datasets/*.json
+
+# Modelos y cache de HuggingFace (muy pesados)
+models/
+*.bin
+*.safetensors
+*.h5
+*.ckpt
+*.pth
+*.pt
+.cache/
+huggingface_cache/
+
+# PyTorch
+*.pth.tar
+
+# Logs
+*.log
+logs/
+wandb/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporales
+tmp/
+temp/
+*.tmp
+
+# Cursor AI
+.cursor/
+.cursorrules
+
+# Datasets grandes (si tienes)
+data/
+*.csv
+# Excepto template y READMEs
+!*/README.md
+!*/template.json
+
+# Archivos personales/sensibles
+*.key
+*.env
+.env.local
+secrets.json
+
+# Archivos de contexto muy grandes
+Mech Interp Context Docs*/
+postulacion*/
+*_Context_Docs*/
+
